@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-05-23T10:22:41.625422+00:00",
+  "generated_at": "2026-05-23T11:07:23.024991+00:00",
   "days": 14,
   "signals": {
     "github": [
@@ -10,8 +10,8 @@
         "url": "https://github.com/solana-agent-kit/solana-agent-kit",
         "stars": 620,
         "forks": 110,
-        "pushed_at": "2026-05-22T10:22:41.624804+00:00",
-        "created_at": "2026-03-04T10:22:41.624804+00:00",
+        "pushed_at": "2026-05-22T11:07:23.024782+00:00",
+        "created_at": "2026-03-04T11:07:23.024782+00:00",
         "description": "AI agent toolkit for Solana actions"
       },
       {
@@ -21,8 +21,8 @@
         "url": "https://github.com/sendaifun/sendai",
         "stars": 410,
         "forks": 56,
-        "pushed_at": "2026-05-21T10:22:41.624804+00:00",
-        "created_at": "2026-04-03T10:22:41.624804+00:00",
+        "pushed_at": "2026-05-21T11:07:23.024782+00:00",
+        "created_at": "2026-04-03T11:07:23.024782+00:00",
         "description": "Autonomous agents for Solana apps"
       },
       {
@@ -32,8 +32,8 @@
         "url": "https://github.com/Lightprotocol/light-protocol",
         "stars": 390,
         "forks": 74,
-        "pushed_at": "2026-05-20T10:22:41.624804+00:00",
-        "created_at": "2025-04-18T10:22:41.624804+00:00",
+        "pushed_at": "2026-05-20T11:07:23.024782+00:00",
+        "created_at": "2025-04-18T11:07:23.024782+00:00",
         "description": "ZK compression and compressed account tooling on Solana"
       },
       {
@@ -43,8 +43,8 @@
         "url": "https://github.com/example/depin-solana-indexer",
         "stars": 132,
         "forks": 19,
-        "pushed_at": "2026-05-22T10:22:41.624804+00:00",
-        "created_at": "2026-05-03T10:22:41.624804+00:00",
+        "pushed_at": "2026-05-22T11:07:23.024782+00:00",
+        "created_at": "2026-05-03T11:07:23.024782+00:00",
         "description": "Indexer for Solana DePIN devices and rewards"
       },
       {
@@ -54,8 +54,8 @@
         "url": "https://github.com/example/solana-pay-starter",
         "stars": 260,
         "forks": 48,
-        "pushed_at": "2026-05-19T10:22:41.624804+00:00",
-        "created_at": "2025-09-05T10:22:41.624804+00:00",
+        "pushed_at": "2026-05-19T11:07:23.024782+00:00",
+        "created_at": "2025-09-05T11:07:23.024782+00:00",
         "description": "Solana Pay and stablecoin checkout examples"
       }
     ],
@@ -63,257 +63,10 @@
       {
         "source": "defillama",
         "cluster": "restaking",
-        "name": "Lido",
-        "url": "https://defillama.com/protocol/lido",
-        "tvl": 17972175014.09071,
-        "category": "Liquid Staking",
-        "chains": [
-          "Ethereum",
-          "Solana",
-          "Moonbeam",
-          "Moonriver",
-          "Terra"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "BlackRock BUIDL",
-        "url": "https://defillama.com/protocol/blackrock-buidl",
-        "tvl": 3054831568.710449,
-        "category": "RWA",
-        "chains": [
-          "Ethereum",
-          "Avalanche",
-          "Solana",
-          "Aptos",
-          "Binance",
-          "Optimism",
-          "Arbitrum",
-          "Polygon"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Ondo Yield Assets",
-        "url": "https://defillama.com/protocol/ondo-yield-assets",
-        "tvl": 2690904598.794854,
-        "category": "RWA",
-        "chains": [
-          "Ethereum",
-          "Plume Mainnet",
-          "Ripple",
-          "Sei",
-          "Solana",
-          "Stellar",
-          "Mantle",
-          "Sui",
-          "Noble",
-          "Aptos",
-          "Arbitrum",
-          "Polygon"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Steakhouse Financial",
-        "url": "https://defillama.com/protocol/steakhouse-financial",
-        "tvl": 2131939167.8795004,
-        "category": "Risk Curators",
-        "chains": [
-          "Base",
-          "Ethereum",
-          "Monad",
-          "Solana",
-          "Katana",
-          "Arbitrum",
-          "Polygon",
-          "Corn",
-          "Unichain"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Maple",
-        "url": "https://defillama.com/protocol/maple",
-        "tvl": 1909221489.4154944,
-        "category": "Lending",
-        "chains": [
-          "Ethereum",
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Portal",
-        "url": "https://defillama.com/protocol/portal",
-        "tvl": 1853292830.559384,
-        "category": "Bridge",
-        "chains": [
-          "Ethereum",
-          "Solana",
-          "Binance",
-          "Algorand",
-          "Polygon",
-          "Near",
-          "Base",
-          "Avalanche",
-          "Arbitrum",
-          "Optimism",
-          "Moonbeam",
-          "Celo",
-          "Klaytn",
-          "Terra",
-          "Oasis",
-          "Aurora",
-          "Fantom",
-          "Karura",
-          "Acala",
-          "Terra2",
-          "Injective",
-          "Sui",
-          "Aptos",
-          "XPLA"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Sentora",
-        "url": "https://defillama.com/protocol/sentora",
-        "tvl": 1639375119.7649179,
-        "category": "Risk Curators",
-        "chains": [
-          "Ethereum",
-          "Solana",
-          "Ink"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Gauntlet",
-        "url": "https://defillama.com/protocol/gauntlet",
-        "tvl": 1440447806.8763688,
-        "category": "Risk Curators",
-        "chains": [
-          "Binance",
-          "Ethereum",
-          "Base",
-          "Katana",
-          "Solana",
-          "Arbitrum",
-          "Optimism",
-          "Polygon",
-          "Hyperliquid L1",
-          "Unichain",
-          "Stable",
-          "Tempo"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Kamino Lend",
-        "url": "https://defillama.com/protocol/kamino-lend",
-        "tvl": 1346658599.277896,
-        "category": "Lending",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "restaking",
-        "name": "Sanctum Validator LSTs",
-        "url": "https://defillama.com/protocol/sanctum-validator-lsts",
-        "tvl": 1167269959.4389088,
-        "category": "Liquid Staking",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Ondo Global Markets",
-        "url": "https://defillama.com/protocol/ondo-global-markets",
-        "tvl": 1076065286.8526835,
-        "category": "RWA",
-        "chains": [
-          "Ethereum",
-          "Binance",
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Raydium AMM",
-        "url": "https://defillama.com/protocol/raydium-amm",
-        "tvl": 991100392.7857039,
-        "category": "Dexs",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Jupiter Lend",
-        "url": "https://defillama.com/protocol/jupiter-lend",
-        "tvl": 976150782.8333647,
-        "category": "Lending",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "restaking",
-        "name": "Binance Staked SOL",
-        "url": "https://defillama.com/protocol/binance-staked-sol",
-        "tvl": 904028472.3838027,
-        "category": "Liquid Staking",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Superstate USTB",
-        "url": "https://defillama.com/protocol/superstate-ustb",
-        "tvl": 832571225.373229,
-        "category": "RWA",
-        "chains": [
-          "Ethereum",
-          "Plume Mainnet",
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "restaking",
-        "name": "Jito Liquid Staking",
-        "url": "https://defillama.com/protocol/jito-liquid-staking",
-        "tvl": 807063645.7154137,
-        "category": "Liquid Staking",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "restaking",
-        "name": "Jupiter Staked SOL",
-        "url": "https://defillama.com/protocol/jupiter-staked-sol",
-        "tvl": 790103523.779205,
-        "category": "Liquid Staking",
+        "name": "Solayer",
+        "url": "https://defillama.com/protocol/solayer",
+        "tvl": 210000000,
+        "category": "Restaking",
         "chains": [
           "Solana"
         ]
@@ -321,9 +74,9 @@
       {
         "source": "defillama",
         "cluster": "perps",
-        "name": "Jupiter Perpetual Exchange",
-        "url": "https://defillama.com/protocol/jupiter-perpetual-exchange",
-        "tvl": 655426860.2579186,
+        "name": "Drift",
+        "url": "https://defillama.com/protocol/drift",
+        "tvl": 530000000,
         "category": "Derivatives",
         "chains": [
           "Solana"
@@ -331,899 +84,13 @@
       },
       {
         "source": "defillama",
-        "cluster": "perps",
-        "name": "Aster Bridge",
-        "url": "https://defillama.com/protocol/aster-bridge",
-        "tvl": 588693378.1680824,
-        "category": "Bridge",
-        "chains": [
-          "Binance",
-          "Ethereum",
-          "Arbitrum",
-          "Solana",
-          "Scroll"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "restaking",
-        "name": "DoubleZero Staked SOL",
-        "url": "https://defillama.com/protocol/doublezero-staked-sol",
-        "tvl": 582490610.0876133,
-        "category": "Liquid Staking",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "SolvBTC",
-        "url": "https://defillama.com/protocol/solvbtc",
-        "tvl": 471855599.6008518,
-        "category": "Bridge",
-        "chains": [
-          "Bitcoin",
-          "Ethereum",
-          "Binance",
-          "Solana",
-          "Base",
-          "Arbitrum",
-          "X Layer",
-          "Mantle",
-          "Polygon",
-          "Merlin",
-          "Avalanche",
-          "BOB"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "xStocks",
-        "url": "https://defillama.com/protocol/xstocks",
-        "tvl": 428795287.69643104,
-        "category": "RWA",
-        "chains": [
-          "Solana",
-          "Arbitrum"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Unit",
-        "url": "https://defillama.com/protocol/unit",
-        "tvl": 418224727.65638065,
-        "category": "Bridge",
-        "chains": [
-          "Bitcoin",
-          "Ethereum",
-          "Solana",
-          "Plasma",
-          "Monad"
-        ]
-      },
-      {
-        "source": "defillama",
         "cluster": "payments",
-        "name": "Solstice USX",
-        "url": "https://defillama.com/protocol/solstice-usx",
-        "tvl": 401208892.14217246,
-        "category": "Basis Trading",
+        "name": "Sphere",
+        "url": "https://defillama.com/protocol/sphere",
+        "tvl": 22000000,
+        "category": "Payments",
         "chains": [
           "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Hastra",
-        "url": "https://defillama.com/protocol/hastra",
-        "tvl": 370648117.7699838,
-        "category": "RWA",
-        "chains": [
-          "Solana",
-          "Ethereum"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "BounceBit CeDeFi Yield",
-        "url": "https://defillama.com/protocol/bouncebit-cedefi-yield",
-        "tvl": 353265624.1730367,
-        "category": "Basis Trading",
-        "chains": [
-          "BounceBit",
-          "Binance",
-          "Ethereum",
-          "Solana",
-          "Base"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "PancakeSwap AMM V3",
-        "url": "https://defillama.com/protocol/pancakeswap-amm-v3",
-        "tvl": 328543267.8865361,
-        "category": "Dexs",
-        "chains": [
-          "Binance",
-          "Ethereum",
-          "Base",
-          "Solana",
-          "Arbitrum",
-          "Monad",
-          "zkSync Era",
-          "Linea",
-          "Polygon zkEVM",
-          "Op_Bnb"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "restaking",
-        "name": "Marinade Liquid Staking",
-        "url": "https://defillama.com/protocol/marinade-liquid-staking",
-        "tvl": 261855672.72758156,
-        "category": "Liquid Staking",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Orca DEX",
-        "url": "https://defillama.com/protocol/orca-dex",
-        "tvl": 251540154.4660344,
-        "category": "Dexs",
-        "chains": [
-          "Solana",
-          "Eclipse"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "PumpSwap",
-        "url": "https://defillama.com/protocol/pumpswap",
-        "tvl": 236159859.17327878,
-        "category": "Dexs",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Superstate USCC",
-        "url": "https://defillama.com/protocol/superstate-uscc",
-        "tvl": 234554504.0313863,
-        "category": "Basis Trading",
-        "chains": [
-          "Ethereum",
-          "Solana",
-          "Plume Mainnet"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Marinade Native",
-        "url": "https://defillama.com/protocol/marinade-native",
-        "tvl": 233451037.90071103,
-        "category": "Staking Pool",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "restaking",
-        "name": "Drift Staked SOL",
-        "url": "https://defillama.com/protocol/drift-staked-sol",
-        "tvl": 228406404.2723327,
-        "category": "Liquid Staking",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Meteora DLMM",
-        "url": "https://defillama.com/protocol/meteora-dlmm",
-        "tvl": 211271116.76508895,
-        "category": "Dexs",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Solv Basis Trading",
-        "url": "https://defillama.com/protocol/solv-basis-trading",
-        "tvl": 183596106.07996276,
-        "category": "Basis Trading",
-        "chains": [
-          "Binance",
-          "Arbitrum",
-          "Ethereum",
-          "Mantle",
-          "Polygon",
-          "Solana",
-          "Soneium",
-          "Merlin"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "payments",
-        "name": "OnRe",
-        "url": "https://defillama.com/protocol/onre",
-        "tvl": 183037770.01703218,
-        "category": "RWA",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "OpenEden TBILL",
-        "url": "https://defillama.com/protocol/openeden-tbill",
-        "tvl": 168714594.70406783,
-        "category": "RWA",
-        "chains": [
-          "Ethereum",
-          "Ripple",
-          "Solana",
-          "Arbitrum"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Sanctum Infinity",
-        "url": "https://defillama.com/protocol/sanctum-infinity",
-        "tvl": 167758258.79499567,
-        "category": "Dexs",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "restaking",
-        "name": "Renzo",
-        "url": "https://defillama.com/protocol/renzo",
-        "tvl": 161446915.314344,
-        "category": "Liquid Restaking",
-        "chains": [
-          "Ethereum",
-          "Linea",
-          "Solana",
-          "Arbitrum",
-          "Zircuit",
-          "Monad",
-          "Mode",
-          "Base",
-          "Optimism",
-          "Blast",
-          "Fraxtal",
-          "Binance",
-          "Sei"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Kamino Liquidity",
-        "url": "https://defillama.com/protocol/kamino-liquidity",
-        "tvl": 154611131.14492202,
-        "category": "Liquidity Manager",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Midas RWA",
-        "url": "https://defillama.com/protocol/midas-rwa",
-        "tvl": 130981285.91000007,
-        "category": "RWA",
-        "chains": [
-          "Ethereum",
-          "Monad",
-          "Plasma",
-          "Arbitrum",
-          "Hyperliquid L1",
-          "RSK",
-          "Base",
-          "Binance",
-          "Etherlink",
-          "Plume Mainnet",
-          "Flare",
-          "Solana",
-          "Katana",
-          "Optimism",
-          "Sonic",
-          "Linea",
-          "Unichain",
-          "TAC",
-          "Avalanche",
-          "Mantle",
-          "Ink",
-          "Celo",
-          "Sei",
-          "Berachain",
-          "0G",
-          "Polygon",
-          "XRPL EVM",
-          "Scroll",
-          "Bitcoin",
-          "Sapphire",
-          "Sui"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "restaking",
-        "name": "Phantom SOL",
-        "url": "https://defillama.com/protocol/phantom-sol",
-        "tvl": 123622664.62044379,
-        "category": "Liquid Staking",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "payments",
-        "name": "Theo Network thBill",
-        "url": "https://defillama.com/protocol/theo-network-thbill",
-        "tvl": 114757466.93684924,
-        "category": "RWA",
-        "chains": [
-          "Ethereum",
-          "Arbitrum",
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "restaking",
-        "name": "Bybit Staked SOL",
-        "url": "https://defillama.com/protocol/bybit-staked-sol",
-        "tvl": 111282120.93245614,
-        "category": "Liquid Staking",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "restaking",
-        "name": "The Vault Liquid Staking",
-        "url": "https://defillama.com/protocol/the-vault-liquid-staking",
-        "tvl": 110569694.7271768,
-        "category": "Liquid Staking",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "payments",
-        "name": "RockawayX",
-        "url": "https://defillama.com/protocol/rockawayx",
-        "tvl": 107140489.72806695,
-        "category": "Risk Curators",
-        "chains": [
-          "Ethereum",
-          "Solana",
-          "Sei",
-          "Binance",
-          "Etherlink",
-          "Plume Mainnet"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "restaking",
-        "name": "JPool",
-        "url": "https://defillama.com/protocol/jpool",
-        "tvl": 105709114.40664586,
-        "category": "Liquid Staking",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Hyperithm",
-        "url": "https://defillama.com/protocol/hyperithm",
-        "tvl": 105430621.19189858,
-        "category": "Risk Curators",
-        "chains": [
-          "Ethereum",
-          "Monad",
-          "Solana",
-          "Arbitrum",
-          "Plasma",
-          "Stable",
-          "Hyperliquid L1",
-          "Katana",
-          "Binance",
-          "XRPL EVM"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "SoSoValue Indexes",
-        "url": "https://defillama.com/protocol/sosovalue-indexes",
-        "tvl": 93603802.2655003,
-        "category": "Indexes",
-        "chains": [
-          "Bitcoin",
-          "Ethereum",
-          "Binance",
-          "Solana",
-          "Ripple",
-          "Doge",
-          "Cardano",
-          "Hyperliquid L1"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Apollo Diversified Credit Securitize Fund",
-        "url": "https://defillama.com/protocol/apollo-diversified-credit-securitize-fund",
-        "tvl": 89652065.00145537,
-        "category": "RWA",
-        "chains": [
-          "Ethereum",
-          "Aptos",
-          "Sei",
-          "Ink",
-          "Avalanche",
-          "Polygon",
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "restaking",
-        "name": "BlazeStake",
-        "url": "https://defillama.com/protocol/blazestake",
-        "tvl": 86389208.04742312,
-        "category": "Liquid Staking",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Lulo",
-        "url": "https://defillama.com/protocol/lulo",
-        "tvl": 84767437.62028085,
-        "category": "Yield Aggregator",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Loopscale",
-        "url": "https://defillama.com/protocol/loopscale",
-        "tvl": 82548909.82062045,
-        "category": "Lending",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "payments",
-        "name": "Unitas",
-        "url": "https://defillama.com/protocol/unitas",
-        "tvl": 81981786.76054354,
-        "category": "Basis Trading",
-        "chains": [
-          "Binance",
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "NEAR Intents",
-        "url": "https://defillama.com/protocol/near-intents",
-        "tvl": 79980297.90371576,
-        "category": "Cross Chain Bridge",
-        "chains": [
-          "Near",
-          "Ethereum",
-          "Bitcoin",
-          "Tron",
-          "Solana",
-          "Arbitrum",
-          "Litecoin",
-          "Polygon",
-          "Binance",
-          "Ripple",
-          "TON",
-          "Base",
-          "xDai",
-          "Avalanche",
-          "Doge",
-          "Monad",
-          "Optimism",
-          "Cardano",
-          "Berachain",
-          "Sui",
-          "Aptos",
-          "Dash",
-          "X Layer",
-          "Stellar",
-          "Aurora"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Exponent",
-        "url": "https://defillama.com/protocol/exponent",
-        "tvl": 78531840.38352706,
-        "category": "Yield",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Save",
-        "url": "https://defillama.com/protocol/save",
-        "tvl": 75357716.6719514,
-        "category": "Lending",
-        "chains": [
-          "Solana",
-          "Eclipse"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Marinade Select",
-        "url": "https://defillama.com/protocol/marinade-select",
-        "tvl": 73777400.20962371,
-        "category": "Staking Pool",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "MatrixDock XAUM",
-        "url": "https://defillama.com/protocol/matrixdock-xaum",
-        "tvl": 70379087.31082863,
-        "category": "RWA",
-        "chains": [
-          "Binance",
-          "Ethereum",
-          "Sui",
-          "Solana",
-          "Plume Mainnet"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "restaking",
-        "name": "Helius Staked SOL",
-        "url": "https://defillama.com/protocol/helius-staked-sol",
-        "tvl": 70334265.00629742,
-        "category": "Liquid Staking",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "restaking",
-        "name": "Edgevana",
-        "url": "https://defillama.com/protocol/edgevana",
-        "tvl": 68572921.18687779,
-        "category": "Liquid Staking",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "restaking",
-        "name": "DFDV Staked SOL",
-        "url": "https://defillama.com/protocol/dfdv-staked-sol",
-        "tvl": 67697287.4668175,
-        "category": "Liquid Staking",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "SoDEX Bridge",
-        "url": "https://defillama.com/protocol/sodex-bridge",
-        "tvl": 63976551.17589936,
-        "category": "Bridge",
-        "chains": [
-          "Base",
-          "Arbitrum",
-          "Ethereum",
-          "Binance",
-          "Bitcoin",
-          "Hyperliquid L1",
-          "Solana",
-          "Ripple",
-          "Doge",
-          "Litecoin",
-          "Cardano"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Project 0",
-        "url": "https://defillama.com/protocol/project-0",
-        "tvl": 63059872.16198104,
-        "category": "Lending",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "restaking",
-        "name": "STKESOL by SOL Strategies",
-        "url": "https://defillama.com/protocol/stkesol-by-sol-strategies",
-        "tvl": 62380693.30417374,
-        "category": "Liquid Staking",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "restaking",
-        "name": "JagPool Staked SOL",
-        "url": "https://defillama.com/protocol/jagpool-staked-sol",
-        "tvl": 62369273.30258974,
-        "category": "Liquid Staking",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "KAIO",
-        "url": "https://defillama.com/protocol/kaio",
-        "tvl": 60807027.84487139,
-        "category": "RWA",
-        "chains": [
-          "Sui",
-          "Sei",
-          "Aptos",
-          "Immutable zkEVM",
-          "Near",
-          "Avalanche",
-          "Solana",
-          "Polygon",
-          "Ethereum",
-          "Injective",
-          "Hedera",
-          "Cardano",
-          "XDC",
-          "Mantra"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "VanEck Treasury Fund",
-        "url": "https://defillama.com/protocol/vaneck-treasury-fund",
-        "tvl": 58671631.132445,
-        "category": "RWA",
-        "chains": [
-          "Ethereum",
-          "Binance",
-          "Solana",
-          "Avalanche"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Sanctum Reserve",
-        "url": "https://defillama.com/protocol/sanctum-reserve",
-        "tvl": 50673094.838740274,
-        "category": "Yield",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Nest Credit",
-        "url": "https://defillama.com/protocol/nest-credit",
-        "tvl": 50492982.874960706,
-        "category": "RWA",
-        "chains": [
-          "Plume Mainnet",
-          "Ethereum",
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "perps",
-        "name": "StandX Bridge",
-        "url": "https://defillama.com/protocol/standx-bridge",
-        "tvl": 48774482.69036488,
-        "category": "Canonical Bridge",
-        "chains": [
-          "Binance",
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "payments",
-        "name": "JupUSD",
-        "url": "https://defillama.com/protocol/jupusd",
-        "tvl": 46939665.075864725,
-        "category": "Basis Trading",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Meteora vaults",
-        "url": "https://defillama.com/protocol/meteora-vaults",
-        "tvl": 45289298.49800077,
-        "category": "Yield Aggregator",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "YO Protocol",
-        "url": "https://defillama.com/protocol/yo-protocol",
-        "tvl": 43275561.66308397,
-        "category": "Yield Aggregator",
-        "chains": [
-          "Base",
-          "Ethereum",
-          "Solana",
-          "Arbitrum"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Realms",
-        "url": "https://defillama.com/protocol/realms",
-        "tvl": 42255282.694074295,
-        "category": "Governance Incentives",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "perps",
-        "name": "GMTrade",
-        "url": "https://defillama.com/protocol/gmtrade",
-        "tvl": 39471586.82514131,
-        "category": "Derivatives",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "marginfi Lending",
-        "url": "https://defillama.com/protocol/marginfi-lending",
-        "tvl": 36796261.42794237,
-        "category": "Lending",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Meteora DAMM V2",
-        "url": "https://defillama.com/protocol/meteora-damm-v2",
-        "tvl": 32962150.3437883,
-        "category": "Dexs",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "perps",
-        "name": "Pacifica",
-        "url": "https://defillama.com/protocol/pacifica",
-        "tvl": 29839432.58683353,
-        "category": "Derivatives",
-        "chains": [
-          "Solana"
-        ]
-      },
-      {
-        "source": "defillama",
-        "cluster": "defi",
-        "name": "Wan Bridge",
-        "url": "https://defillama.com/protocol/wan-bridge",
-        "tvl": 25562859.513066757,
-        "category": "Bridge",
-        "chains": [
-          "Cardano",
-          "Binance",
-          "Ethereum",
-          "Bitcoin",
-          "Ripple",
-          "Arbitrum",
-          "Optimism",
-          "Avalanche",
-          "X Layer",
-          "Solana",
-          "Base",
-          "Polygon",
-          "Wanchain",
-          "Metis",
-          "Blast",
-          "zkSync Era",
-          "Celo",
-          "Litecoin",
-          "Linea",
-          "Astar",
-          "Doge",
-          "Moonriver",
-          "XDC",
-          "Fantom",
-          "Op_Bnb",
-          "Moonbeam",
-          "Polygon zkEVM",
-          "FunctionX",
-          "Odyssey",
-          "OKExChain",
-          "Bitrock",
-          "Tron",
-          "Songbird",
-          "Noble",
-          "Energi",
-          "Telos"
         ]
       }
     ],
@@ -1233,7 +100,7 @@
         "cluster": "ai agents",
         "author": "ecosystem_kol",
         "url": "local://kol/1",
-        "published_at": "2026-05-22T10:22:41.624804+00:00",
+        "published_at": "2026-05-22T11:07:23.024782+00:00",
         "text": "Solana agents are moving from demos into actual transaction and portfolio workflows."
       },
       {
@@ -1241,7 +108,7 @@
         "cluster": "compressed state",
         "author": "developer_blog",
         "url": "local://blog/2",
-        "published_at": "2026-05-21T10:22:41.624804+00:00",
+        "published_at": "2026-05-21T11:07:23.024782+00:00",
         "text": "Compressed accounts unlock app scale patterns that were too expensive before."
       },
       {
@@ -1249,7 +116,7 @@
         "cluster": "depin",
         "author": "founder_forum",
         "url": "local://forum/3",
-        "published_at": "2026-05-18T10:22:41.624804+00:00",
+        "published_at": "2026-05-18T11:07:23.024782+00:00",
         "text": "DePIN teams need transparent proof dashboards for device uptime and emissions."
       },
       {
@@ -1257,111 +124,12 @@
         "cluster": "restaking",
         "author": "research_note",
         "url": "local://note/4",
-        "published_at": "2026-05-20T10:22:41.624804+00:00",
+        "published_at": "2026-05-20T11:07:23.024782+00:00",
         "text": "Restaking on Solana may create a new security middleware market."
       }
     ]
   },
   "narratives": [
-    {
-      "cluster": "payments",
-      "score": 34.3,
-      "metrics": {
-        "github_velocity": 0.219,
-        "defi_presence": 1.0,
-        "social_velocity": 0.0,
-        "novelty": 0.0,
-        "source_diversity": 0.667,
-        "evidence_count": 7
-      },
-      "evidence": [
-        {
-          "source": "github",
-          "cluster": "payments",
-          "name": "solana-pay-starter",
-          "url": "https://github.com/example/solana-pay-starter",
-          "stars": 260,
-          "forks": 48,
-          "pushed_at": "2026-05-19T10:22:41.624804+00:00",
-          "created_at": "2025-09-05T10:22:41.624804+00:00",
-          "description": "Solana Pay and stablecoin checkout examples"
-        },
-        {
-          "source": "defillama",
-          "cluster": "payments",
-          "name": "Solstice USX",
-          "url": "https://defillama.com/protocol/solstice-usx",
-          "tvl": 401208892.14217246,
-          "category": "Basis Trading",
-          "chains": [
-            "Solana"
-          ]
-        },
-        {
-          "source": "defillama",
-          "cluster": "payments",
-          "name": "OnRe",
-          "url": "https://defillama.com/protocol/onre",
-          "tvl": 183037770.01703218,
-          "category": "RWA",
-          "chains": [
-            "Solana"
-          ]
-        },
-        {
-          "source": "defillama",
-          "cluster": "payments",
-          "name": "Theo Network thBill",
-          "url": "https://defillama.com/protocol/theo-network-thbill",
-          "tvl": 114757466.93684924,
-          "category": "RWA",
-          "chains": [
-            "Ethereum",
-            "Arbitrum",
-            "Solana"
-          ]
-        },
-        {
-          "source": "defillama",
-          "cluster": "payments",
-          "name": "RockawayX",
-          "url": "https://defillama.com/protocol/rockawayx",
-          "tvl": 107140489.72806695,
-          "category": "Risk Curators",
-          "chains": [
-            "Ethereum",
-            "Solana",
-            "Sei",
-            "Binance",
-            "Etherlink",
-            "Plume Mainnet"
-          ]
-        },
-        {
-          "source": "defillama",
-          "cluster": "payments",
-          "name": "Unitas",
-          "url": "https://defillama.com/protocol/unitas",
-          "tvl": 81981786.76054354,
-          "category": "Basis Trading",
-          "chains": [
-            "Binance",
-            "Solana"
-          ]
-        },
-        {
-          "source": "defillama",
-          "cluster": "payments",
-          "name": "JupUSD",
-          "url": "https://defillama.com/protocol/jupusd",
-          "tvl": 46939665.075864725,
-          "category": "Basis Trading",
-          "chains": [
-            "Solana"
-          ]
-        }
-      ]
-    },
     {
       "cluster": "ai agents",
       "score": 34.1,
@@ -1381,8 +149,8 @@
           "url": "https://github.com/solana-agent-kit/solana-agent-kit",
           "stars": 620,
           "forks": 110,
-          "pushed_at": "2026-05-22T10:22:41.624804+00:00",
-          "created_at": "2026-03-04T10:22:41.624804+00:00",
+          "pushed_at": "2026-05-22T11:07:23.024782+00:00",
+          "created_at": "2026-03-04T11:07:23.024782+00:00",
           "description": "AI agent toolkit for Solana actions"
         },
         {
@@ -1392,8 +160,8 @@
           "url": "https://github.com/sendaifun/sendai",
           "stars": 410,
           "forks": 56,
-          "pushed_at": "2026-05-21T10:22:41.624804+00:00",
-          "created_at": "2026-04-03T10:22:41.624804+00:00",
+          "pushed_at": "2026-05-21T11:07:23.024782+00:00",
+          "created_at": "2026-04-03T11:07:23.024782+00:00",
           "description": "Autonomous agents for Solana apps"
         },
         {
@@ -1401,353 +169,8 @@
           "cluster": "ai agents",
           "author": "ecosystem_kol",
           "url": "local://kol/1",
-          "published_at": "2026-05-22T10:22:41.624804+00:00",
+          "published_at": "2026-05-22T11:07:23.024782+00:00",
           "text": "Solana agents are moving from demos into actual transaction and portfolio workflows."
-        }
-      ]
-    },
-    {
-      "cluster": "restaking",
-      "score": 31.9,
-      "metrics": {
-        "github_velocity": 0.0,
-        "defi_presence": 1.0,
-        "social_velocity": 0.2,
-        "novelty": 0.083,
-        "source_diversity": 0.667,
-        "evidence_count": 20
-      },
-      "evidence": [
-        {
-          "source": "defillama",
-          "cluster": "restaking",
-          "name": "Lido",
-          "url": "https://defillama.com/protocol/lido",
-          "tvl": 17972175014.09071,
-          "category": "Liquid Staking",
-          "chains": [
-            "Ethereum",
-            "Solana",
-            "Moonbeam",
-            "Moonriver",
-            "Terra"
-          ]
-        },
-        {
-          "source": "defillama",
-          "cluster": "restaking",
-          "name": "Sanctum Validator LSTs",
-          "url": "https://defillama.com/protocol/sanctum-validator-lsts",
-          "tvl": 1167269959.4389088,
-          "category": "Liquid Staking",
-          "chains": [
-            "Solana"
-          ]
-        },
-        {
-          "source": "defillama",
-          "cluster": "restaking",
-          "name": "Binance Staked SOL",
-          "url": "https://defillama.com/protocol/binance-staked-sol",
-          "tvl": 904028472.3838027,
-          "category": "Liquid Staking",
-          "chains": [
-            "Solana"
-          ]
-        },
-        {
-          "source": "defillama",
-          "cluster": "restaking",
-          "name": "Jito Liquid Staking",
-          "url": "https://defillama.com/protocol/jito-liquid-staking",
-          "tvl": 807063645.7154137,
-          "category": "Liquid Staking",
-          "chains": [
-            "Solana"
-          ]
-        },
-        {
-          "source": "defillama",
-          "cluster": "restaking",
-          "name": "Jupiter Staked SOL",
-          "url": "https://defillama.com/protocol/jupiter-staked-sol",
-          "tvl": 790103523.779205,
-          "category": "Liquid Staking",
-          "chains": [
-            "Solana"
-          ]
-        },
-        {
-          "source": "defillama",
-          "cluster": "restaking",
-          "name": "DoubleZero Staked SOL",
-          "url": "https://defillama.com/protocol/doublezero-staked-sol",
-          "tvl": 582490610.0876133,
-          "category": "Liquid Staking",
-          "chains": [
-            "Solana"
-          ]
-        },
-        {
-          "source": "defillama",
-          "cluster": "restaking",
-          "name": "Marinade Liquid Staking",
-          "url": "https://defillama.com/protocol/marinade-liquid-staking",
-          "tvl": 261855672.72758156,
-          "category": "Liquid Staking",
-          "chains": [
-            "Solana"
-          ]
-        },
-        {
-          "source": "defillama",
-          "cluster": "restaking",
-          "name": "Drift Staked SOL",
-          "url": "https://defillama.com/protocol/drift-staked-sol",
-          "tvl": 228406404.2723327,
-          "category": "Liquid Staking",
-          "chains": [
-            "Solana"
-          ]
-        }
-      ]
-    },
-    {
-      "cluster": "defi",
-      "score": 23.3,
-      "metrics": {
-        "github_velocity": 0.0,
-        "defi_presence": 1.0,
-        "social_velocity": 0.0,
-        "novelty": 0.0,
-        "source_diversity": 0.333,
-        "evidence_count": 50
-      },
-      "evidence": [
-        {
-          "source": "defillama",
-          "cluster": "defi",
-          "name": "BlackRock BUIDL",
-          "url": "https://defillama.com/protocol/blackrock-buidl",
-          "tvl": 3054831568.710449,
-          "category": "RWA",
-          "chains": [
-            "Ethereum",
-            "Avalanche",
-            "Solana",
-            "Aptos",
-            "Binance",
-            "Optimism",
-            "Arbitrum",
-            "Polygon"
-          ]
-        },
-        {
-          "source": "defillama",
-          "cluster": "defi",
-          "name": "Ondo Yield Assets",
-          "url": "https://defillama.com/protocol/ondo-yield-assets",
-          "tvl": 2690904598.794854,
-          "category": "RWA",
-          "chains": [
-            "Ethereum",
-            "Plume Mainnet",
-            "Ripple",
-            "Sei",
-            "Solana",
-            "Stellar",
-            "Mantle",
-            "Sui",
-            "Noble",
-            "Aptos",
-            "Arbitrum",
-            "Polygon"
-          ]
-        },
-        {
-          "source": "defillama",
-          "cluster": "defi",
-          "name": "Steakhouse Financial",
-          "url": "https://defillama.com/protocol/steakhouse-financial",
-          "tvl": 2131939167.8795004,
-          "category": "Risk Curators",
-          "chains": [
-            "Base",
-            "Ethereum",
-            "Monad",
-            "Solana",
-            "Katana",
-            "Arbitrum",
-            "Polygon",
-            "Corn",
-            "Unichain"
-          ]
-        },
-        {
-          "source": "defillama",
-          "cluster": "defi",
-          "name": "Maple",
-          "url": "https://defillama.com/protocol/maple",
-          "tvl": 1909221489.4154944,
-          "category": "Lending",
-          "chains": [
-            "Ethereum",
-            "Solana"
-          ]
-        },
-        {
-          "source": "defillama",
-          "cluster": "defi",
-          "name": "Portal",
-          "url": "https://defillama.com/protocol/portal",
-          "tvl": 1853292830.559384,
-          "category": "Bridge",
-          "chains": [
-            "Ethereum",
-            "Solana",
-            "Binance",
-            "Algorand",
-            "Polygon",
-            "Near",
-            "Base",
-            "Avalanche",
-            "Arbitrum",
-            "Optimism",
-            "Moonbeam",
-            "Celo",
-            "Klaytn",
-            "Terra",
-            "Oasis",
-            "Aurora",
-            "Fantom",
-            "Karura",
-            "Acala",
-            "Terra2",
-            "Injective",
-            "Sui",
-            "Aptos",
-            "XPLA"
-          ]
-        },
-        {
-          "source": "defillama",
-          "cluster": "defi",
-          "name": "Sentora",
-          "url": "https://defillama.com/protocol/sentora",
-          "tvl": 1639375119.7649179,
-          "category": "Risk Curators",
-          "chains": [
-            "Ethereum",
-            "Solana",
-            "Ink"
-          ]
-        },
-        {
-          "source": "defillama",
-          "cluster": "defi",
-          "name": "Gauntlet",
-          "url": "https://defillama.com/protocol/gauntlet",
-          "tvl": 1440447806.8763688,
-          "category": "Risk Curators",
-          "chains": [
-            "Binance",
-            "Ethereum",
-            "Base",
-            "Katana",
-            "Solana",
-            "Arbitrum",
-            "Optimism",
-            "Polygon",
-            "Hyperliquid L1",
-            "Unichain",
-            "Stable",
-            "Tempo"
-          ]
-        },
-        {
-          "source": "defillama",
-          "cluster": "defi",
-          "name": "Kamino Lend",
-          "url": "https://defillama.com/protocol/kamino-lend",
-          "tvl": 1346658599.277896,
-          "category": "Lending",
-          "chains": [
-            "Solana"
-          ]
-        }
-      ]
-    },
-    {
-      "cluster": "perps",
-      "score": 23.3,
-      "metrics": {
-        "github_velocity": 0.0,
-        "defi_presence": 1.0,
-        "social_velocity": 0.0,
-        "novelty": 0.0,
-        "source_diversity": 0.333,
-        "evidence_count": 5
-      },
-      "evidence": [
-        {
-          "source": "defillama",
-          "cluster": "perps",
-          "name": "Jupiter Perpetual Exchange",
-          "url": "https://defillama.com/protocol/jupiter-perpetual-exchange",
-          "tvl": 655426860.2579186,
-          "category": "Derivatives",
-          "chains": [
-            "Solana"
-          ]
-        },
-        {
-          "source": "defillama",
-          "cluster": "perps",
-          "name": "Aster Bridge",
-          "url": "https://defillama.com/protocol/aster-bridge",
-          "tvl": 588693378.1680824,
-          "category": "Bridge",
-          "chains": [
-            "Binance",
-            "Ethereum",
-            "Arbitrum",
-            "Solana",
-            "Scroll"
-          ]
-        },
-        {
-          "source": "defillama",
-          "cluster": "perps",
-          "name": "StandX Bridge",
-          "url": "https://defillama.com/protocol/standx-bridge",
-          "tvl": 48774482.69036488,
-          "category": "Canonical Bridge",
-          "chains": [
-            "Binance",
-            "Solana"
-          ]
-        },
-        {
-          "source": "defillama",
-          "cluster": "perps",
-          "name": "GMTrade",
-          "url": "https://defillama.com/protocol/gmtrade",
-          "tvl": 39471586.82514131,
-          "category": "Derivatives",
-          "chains": [
-            "Solana"
-          ]
-        },
-        {
-          "source": "defillama",
-          "cluster": "perps",
-          "name": "Pacifica",
-          "url": "https://defillama.com/protocol/pacifica",
-          "tvl": 29839432.58683353,
-          "category": "Derivatives",
-          "chains": [
-            "Solana"
-          ]
         }
       ]
     },
@@ -1770,8 +193,8 @@
           "url": "https://github.com/example/depin-solana-indexer",
           "stars": 132,
           "forks": 19,
-          "pushed_at": "2026-05-22T10:22:41.624804+00:00",
-          "created_at": "2026-05-03T10:22:41.624804+00:00",
+          "pushed_at": "2026-05-22T11:07:23.024782+00:00",
+          "created_at": "2026-05-03T11:07:23.024782+00:00",
           "description": "Indexer for Solana DePIN devices and rewards"
         },
         {
@@ -1779,7 +202,7 @@
           "cluster": "depin",
           "author": "founder_forum",
           "url": "local://forum/3",
-          "published_at": "2026-05-18T10:22:41.624804+00:00",
+          "published_at": "2026-05-18T11:07:23.024782+00:00",
           "text": "DePIN teams need transparent proof dashboards for device uptime and emissions."
         }
       ]
@@ -1803,8 +226,8 @@
           "url": "https://github.com/Lightprotocol/light-protocol",
           "stars": 390,
           "forks": 74,
-          "pushed_at": "2026-05-20T10:22:41.624804+00:00",
-          "created_at": "2025-04-18T10:22:41.624804+00:00",
+          "pushed_at": "2026-05-20T11:07:23.024782+00:00",
+          "created_at": "2025-04-18T11:07:23.024782+00:00",
           "description": "ZK compression and compressed account tooling on Solana"
         },
         {
@@ -1812,22 +235,107 @@
           "cluster": "compressed state",
           "author": "developer_blog",
           "url": "local://blog/2",
-          "published_at": "2026-05-21T10:22:41.624804+00:00",
+          "published_at": "2026-05-21T11:07:23.024782+00:00",
           "text": "Compressed accounts unlock app scale patterns that were too expensive before."
+        }
+      ]
+    },
+    {
+      "cluster": "payments",
+      "score": 20.2,
+      "metrics": {
+        "github_velocity": 0.219,
+        "defi_presence": 0.294,
+        "social_velocity": 0.0,
+        "novelty": 0.0,
+        "source_diversity": 0.667,
+        "evidence_count": 2
+      },
+      "evidence": [
+        {
+          "source": "github",
+          "cluster": "payments",
+          "name": "solana-pay-starter",
+          "url": "https://github.com/example/solana-pay-starter",
+          "stars": 260,
+          "forks": 48,
+          "pushed_at": "2026-05-19T11:07:23.024782+00:00",
+          "created_at": "2025-09-05T11:07:23.024782+00:00",
+          "description": "Solana Pay and stablecoin checkout examples"
+        },
+        {
+          "source": "defillama",
+          "cluster": "payments",
+          "name": "Sphere",
+          "url": "https://defillama.com/protocol/sphere",
+          "tvl": 22000000,
+          "category": "Payments",
+          "chains": [
+            "Solana"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster": "restaking",
+      "score": 18.6,
+      "metrics": {
+        "github_velocity": 0.0,
+        "defi_presence": 0.333,
+        "social_velocity": 0.2,
+        "novelty": 0.083,
+        "source_diversity": 0.667,
+        "evidence_count": 2
+      },
+      "evidence": [
+        {
+          "source": "defillama",
+          "cluster": "restaking",
+          "name": "Solayer",
+          "url": "https://defillama.com/protocol/solayer",
+          "tvl": 210000000,
+          "category": "Restaking",
+          "chains": [
+            "Solana"
+          ]
+        },
+        {
+          "source": "social",
+          "cluster": "restaking",
+          "author": "research_note",
+          "url": "local://note/4",
+          "published_at": "2026-05-20T11:07:23.024782+00:00",
+          "text": "Restaking on Solana may create a new security middleware market."
+        }
+      ]
+    },
+    {
+      "cluster": "perps",
+      "score": 10.3,
+      "metrics": {
+        "github_velocity": 0.0,
+        "defi_presence": 0.349,
+        "social_velocity": 0.0,
+        "novelty": 0.0,
+        "source_diversity": 0.333,
+        "evidence_count": 1
+      },
+      "evidence": [
+        {
+          "source": "defillama",
+          "cluster": "perps",
+          "name": "Drift",
+          "url": "https://defillama.com/protocol/drift",
+          "tvl": 530000000,
+          "category": "Derivatives",
+          "chains": [
+            "Solana"
+          ]
         }
       ]
     }
   ],
   "ideas": [
-    {
-      "narrative": "payments",
-      "narrative_score": 34.3,
-      "title": "Stablecoin Payment Ops Console",
-      "target_user": "internet merchants and freelancers accepting USDC/Solana Pay",
-      "mvp_scope": "invoice links, settlement monitoring, refund flows, and accounting export",
-      "validation_plan": "process 50 testnet/mainnet micro-invoices and compare ops time versus manual wallet tracking",
-      "why_now": "Detected score 34.3 with evidence across 2 source types and 7 supporting signals."
-    },
     {
       "narrative": "ai agents",
       "narrative_score": 34.1,
@@ -1838,33 +346,6 @@
       "why_now": "Detected score 34.1 with evidence across 2 source types and 3 supporting signals."
     },
     {
-      "narrative": "restaking",
-      "narrative_score": 31.9,
-      "title": "Solana Restaking Risk Registry",
-      "target_user": "stakers, validators, and middleware builders",
-      "mvp_scope": "registry of AVS/middleware risk assumptions, operator exposure, and slashing conditions",
-      "validation_plan": "cover top restaking protocols and publish risk diff reports weekly",
-      "why_now": "Detected score 31.9 with evidence across 2 source types and 20 supporting signals."
-    },
-    {
-      "narrative": "defi",
-      "narrative_score": 23.3,
-      "title": "Defi Signal Explorer",
-      "target_user": "Solana founders and ecosystem teams",
-      "mvp_scope": "curated dashboard and alerting workflow around the detected signal",
-      "validation_plan": "interview five target users and measure weekly retained usage",
-      "why_now": "Detected score 23.3 with evidence across 1 source types and 50 supporting signals."
-    },
-    {
-      "narrative": "perps",
-      "narrative_score": 23.3,
-      "title": "Cross-Venue Perps Risk Copilot",
-      "target_user": "active traders and treasury managers using Solana perps venues",
-      "mvp_scope": "position import, liquidation distance alerts, funding monitor, and strategy journal",
-      "validation_plan": "backtest against public market snapshots and track alert precision",
-      "why_now": "Detected score 23.3 with evidence across 1 source types and 5 supporting signals."
-    },
-    {
       "narrative": "depin",
       "narrative_score": 21.0,
       "title": "DePIN Proof-of-Work Transparency Dashboard",
@@ -1872,6 +353,42 @@
       "mvp_scope": "device uptime/reward anomaly indexer with Solana reward account reconciliation",
       "validation_plan": "detect at least three operator anomalies in public network data",
       "why_now": "Detected score 21.0 with evidence across 2 source types and 2 supporting signals."
+    },
+    {
+      "narrative": "compressed state",
+      "narrative_score": 20.2,
+      "title": "Compressed App State Starter Kit",
+      "target_user": "consumer app teams that need cheap high-volume user state on Solana",
+      "mvp_scope": "SDK, templates, and dashboard for compressed accounts/events with cost comparison versus standard accounts",
+      "validation_plan": "port one points/loyalty app and show cost reduction at 100k users",
+      "why_now": "Detected score 20.2 with evidence across 2 source types and 2 supporting signals."
+    },
+    {
+      "narrative": "payments",
+      "narrative_score": 20.2,
+      "title": "Stablecoin Payment Ops Console",
+      "target_user": "internet merchants and freelancers accepting USDC/Solana Pay",
+      "mvp_scope": "invoice links, settlement monitoring, refund flows, and accounting export",
+      "validation_plan": "process 50 testnet/mainnet micro-invoices and compare ops time versus manual wallet tracking",
+      "why_now": "Detected score 20.2 with evidence across 2 source types and 2 supporting signals."
+    },
+    {
+      "narrative": "restaking",
+      "narrative_score": 18.6,
+      "title": "Solana Restaking Risk Registry",
+      "target_user": "stakers, validators, and middleware builders",
+      "mvp_scope": "registry of AVS/middleware risk assumptions, operator exposure, and slashing conditions",
+      "validation_plan": "cover top restaking protocols and publish risk diff reports weekly",
+      "why_now": "Detected score 18.6 with evidence across 2 source types and 2 supporting signals."
+    },
+    {
+      "narrative": "perps",
+      "narrative_score": 10.3,
+      "title": "Cross-Venue Perps Risk Copilot",
+      "target_user": "active traders and treasury managers using Solana perps venues",
+      "mvp_scope": "position import, liquidation distance alerts, funding monitor, and strategy journal",
+      "validation_plan": "backtest against public market snapshots and track alert precision",
+      "why_now": "Detected score 10.3 with evidence across 1 source types and 1 supporting signals."
     }
   ]
 }
